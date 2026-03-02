@@ -1,0 +1,38 @@
+{
+  "hit_rate": {
+    "Hit@1": 0.222,
+    "Hit@3": 0.428,
+    "Hit@5": 0.546,
+    "Hit@10": 0.722,
+    "avg_latency_ms": 0.454
+  },
+  "aov_uplift": {
+    "single_item_avg_bill": 525.61,
+    "multi_item_avg_bill": 935.73,
+    "potential_aov_uplift_pct": 78.0,
+    "csao_attach_rate": 1.0
+  },
+  "latency_benchmark": {
+    "p50_ms": 0.761,
+    "p95_ms": 1.207,
+    "p99_ms": 2.438,
+    "max_ms": 3.443
+  },
+  "graph_stats": {
+    "total_items": 244,
+    "total_orders": 21131,
+    "multi_item_orders": 11559,
+    "global_graph_nodes": 85,
+    "total_rules": 545,
+    "sub_graphs_count": 13,
+    "bert_model": "all-MiniLM-L6-v2",
+    "embedding_dim": 384,
+    "semantic_clusters": 39
+  },
+  "phase2_features": {
+    "mmr_lambda": 0.6,
+    "ev_weight": 0.3,
+    "xgb_val_auc": 0.9274,
+    "xgb_val_accuracy": 0.8552
+  }
+}
